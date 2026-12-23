@@ -40,7 +40,7 @@ importers:
         version: 18.2.22
       '@vitejs/plugin-react-swc':
         specifier: ^3.10.2
-        version: 3.10.2(vite@7.3.7)
+        version: 3.10.2(vite@7.3.8)
       bowser:
         specifier: ^2.11.0
         version: 2.11.0
@@ -66,11 +66,11 @@ importers:
         specifier: ^4.8.1
         version: 4.8.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       vite:
-        specifier: ^7.3.7
-        version: 7.3.7
+        specifier: ^7.3.8
+        version: 7.3.8
       vite-plugin-svgr:
         specifier: ^4.3.0
-        version: 4.3.0(rollup@4.62.3)(supports-color@5.5.0)(vite@7.3.7)
+        version: 4.3.0(rollup@4.62.3)(supports-color@5.5.0)(vite@7.3.8)
       workbox-routing:
         specifier: ^7.0.0
         version: 7.0.0
@@ -1295,8 +1295,8 @@ packages:
     peerDependencies:
       vite: '>=2.6.0'
 
-  vite@7.3.7:
-    resolution: {integrity: sha512-AHEzTORMbi7/7aXp7w7KZ5+DCUdSeLsJz0grY8xHpc9DHdYb0vQu6DqJfm2tOw3gDExNgPgnJTXxM6syYFHaCA==}
+  vite@7.3.8:
+    resolution: {integrity: sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2042,11 +2042,11 @@ snapshots:
 
   '@types/scheduler@0.16.8': {}
 
-  '@vitejs/plugin-react-swc@3.10.2(vite@7.3.7)':
+  '@vitejs/plugin-react-swc@3.10.2(vite@7.3.8)':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-beta.11
       '@swc/core': 1.12.11
-      vite: 7.3.7
+      vite: 7.3.8
     transitivePeerDependencies:
       - '@swc/helpers'
 
@@ -2461,18 +2461,18 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
-  vite-plugin-svgr@4.3.0(rollup@4.62.3)(supports-color@5.5.0)(vite@7.3.7):
+  vite-plugin-svgr@4.3.0(rollup@4.62.3)(supports-color@5.5.0)(vite@7.3.8):
     dependencies:
       '@rollup/pluginutils': 5.2.0(rollup@4.62.3)
       '@svgr/core': 8.1.0(supports-color@5.5.0)
       '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(supports-color@5.5.0))(supports-color@5.5.0)
-      vite: 7.3.7
+      vite: 7.3.8
     transitivePeerDependencies:
       - rollup
       - supports-color
       - typescript
 
-  vite@7.3.7:
+  vite@7.3.8:
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.5)
